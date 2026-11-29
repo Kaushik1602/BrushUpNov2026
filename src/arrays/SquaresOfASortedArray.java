@@ -25,7 +25,7 @@ public class SquaresOfASortedArray {
         int left = 0;
         int right = nums.length-1;
         int i = right;
-        while (left<right){
+        while (i>=0){
 
             if (Math.abs(nums[left])>Math.abs(nums[right])){
                 resultArr[i] = nums[left]*nums[left];
