@@ -4,7 +4,7 @@ import java.util.Arrays;
 
 public class MoveZeroes {
     public static void main(String[] args) {
-        int[] nums = {0,1,0,3,12};
+        int[] nums = {4,2,4,0,0,3,0,5,1,0};
         moveZeroes(nums);
         System.out.println(Arrays.toString(nums));
     }
@@ -18,11 +18,12 @@ public class MoveZeroes {
                 nums[r]=0;
                 l++;
                 r++;
+                continue;
             }
-            if(r<nums.length && nums[r]==0){
+            if(r<l || nums[r]==0){
                 r++;
             }
-            if(l<nums.length && nums[l]!=0){
+            if(nums[l]!=0){
                 l++;
             }
         }
